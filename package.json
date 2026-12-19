@@ -14,23 +14,23 @@
 		"format:check": "prettier --check ."
 	},
 	"devDependencies": {
-		"@sentry/vite-plugin": "^11.24.0",
-		"@sveltejs/kit": "^3.5.2",
+		"@sentry/vite-plugin": "^11.27.0",
+		"@sveltejs/kit": "^3.5.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@types/culori": "^4.0.1",
-		"@types/node": "^26.6.11",
-		"prettier": "^3.10.2",
+		"@types/node": "^26.6.12",
+		"prettier": "^3.10.3",
 		"prettier-plugin-svelte": "^4.2.0",
-		"svelte": "^5.60.2",
-		"svelte-check": "^4.7.9",
+		"svelte": "^5.61.1",
+		"svelte-check": "^4.8.1",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.2",
+		"vite": "^8.4.4",
 		"vitest": "^5.1.2"
 	},
 	"dependencies": {
 		"@fontsource-variable/archivo": "^5.3.1",
 		"@fontsource-variable/jetbrains-mono": "^5.3.1",
-		"@sentry/browser": "^11.24.0",
+		"@sentry/browser": "^11.27.0",
 		"@sveltejs/adapter-static": "^4.0.1",
 		"culori": "^4.0.2"
 	},
